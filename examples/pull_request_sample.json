@@ -1,0 +1,13 @@
+{
+  "title": "Harden report export handler",
+  "files": [
+    {
+      "path": "app/exporter.py",
+      "content": "import subprocess\n\ndef export(command):\n    subprocess.run(command, shell=True)\n"
+    },
+    {
+      "path": "app/parser.py",
+      "content": "def parse_expression(value):\n    return eval(value)\n"
+    }
+  ]
+}
